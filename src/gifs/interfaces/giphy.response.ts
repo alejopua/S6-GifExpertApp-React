@@ -5,7 +5,6 @@ export interface GiphyResponse {
 }
 
 export interface GiphyGif {
-  type: Type;
   id: string;
   url: string;
   slug: string;
@@ -15,7 +14,6 @@ export interface GiphyGif {
   username: string;
   source: string;
   title: string;
-  rating: Rating;
   content_url: string;
   source_tld: string;
   source_post_url: string;
@@ -98,15 +96,6 @@ export interface FixedHeight {
 export interface Looping {
   mp4_size?: string;
   mp4?: string;
-}
-
-export enum Rating {
-  G = "g",
-  PG = "pg",
-}
-
-export enum Type {
-  GIF = "gif",
 }
 
 export interface User {
